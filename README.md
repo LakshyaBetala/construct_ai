@@ -8,6 +8,8 @@ An AI-powered prototype that dynamically adapts construction execution plans usi
 
 ---
 
+**On this page** · [Features](#features) · [Tech Stack](#tech-stack) · [Project Structure](#project-structure) · [Quick Start](#quick-start) · [Usage](#usage)
+
 ## Features
 
 - **Digital Twin Simulation** — generates 3 distinct execution plans (Fast, Cost-Optimized, Balanced) with duration, cost, and risk metrics
